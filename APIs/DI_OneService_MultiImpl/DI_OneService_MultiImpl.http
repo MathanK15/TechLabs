@@ -1,0 +1,11 @@
+@DI_OneService_MultiImpl_HostAddress = http://localhost:5290
+
+POST {{DI_OneService_MultiImpl_HostAddress}}/pay/
+Accept: application/json
+Content-Type: application/json
+
+{
+    "PaymentType": "UPI",
+    "Amount": 100.00
+}
+###
